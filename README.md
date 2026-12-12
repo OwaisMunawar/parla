@@ -3,8 +3,8 @@
 **An AI speaking tutor for iOS and Android. You talk, on-device speech recognition transcribes you, and a tutor replies, corrects you and keeps the conversation going. Every word gets pronunciation feedback, mistakes come back for spaced review, and a StoreKit 2 subscription unlocks unlimited practice.**
 
 [![CI](https://github.com/OwaisMunawar/parla/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/parla/actions/workflows/ci.yml)
-[![Expo SDK 57](https://img.shields.io/badge/Expo%20SDK-57-000020?logo=expo&logoColor=white)](https://docs.expo.dev/versions/v57.0.0/)
-[![React Native 0.86](https://img.shields.io/badge/React%20Native-0.86-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
+[![Expo SDK 58](https://img.shields.io/badge/Expo%20SDK-58-000020?logo=expo&logoColor=white)](https://docs.expo.dev/versions/v58.0.0/)
+[![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
@@ -137,7 +137,7 @@ StoreKit testing only accepts a build that carries the `get-task-allow` entitlem
 
 | Area     | Choice                                                                                                                                                                          |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| App      | Expo SDK 57 (development build), React Native 0.86, React 19.2, Expo Router, React Compiler, TypeScript strict                                                                  |
+| App      | Expo SDK 58 (development build), React Native 0.88, React 19.2, Expo Router, React Compiler, TypeScript strict                                                                  |
 | Speech   | `expo-speech-recognition` (on-device when available, interim results, segments, audio file input), `expo-speech` with per-language voice selection                              |
 | Tutor    | Scripted tutor in the app; `server/` on Node with AI SDK 7 `streamText` + `Output.object` and zod, any provider via env (AI Gateway model ids or an OpenAI-compatible endpoint) |
 | Payments | `expo-iap` 6 (StoreKit 2, Play Billing), optional `react-native-purchases` adapter, local `.storekit` configuration                                                             |

@@ -1,6 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { ScrollView, View } from 'react-native';
+import type { ScrollViewInstance } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useServices } from '@/composition/ServicesProvider';
@@ -42,7 +43,7 @@ export function ConversationScreen({
   const { tutor } = useServices();
   const { session, state } = useConversationSession(scenario, language, level);
   const [open, setOpen] = useState<{ message: ChatMessage; correction: Correction } | null>(null);
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<ScrollViewInstance>(null);
 
   // Keyed by the milestone, so each one mounts a fresh burst exactly once.
   const milestone =

@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "devDependencies": {
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "dependencies": {
     "@ai-sdk/openai-compatible": "^3.0.94",
